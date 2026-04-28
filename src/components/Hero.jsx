@@ -1,4 +1,4 @@
-import { ArrowRight, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { motion } from "framer-motion";
 
 function Hero() {
@@ -11,8 +11,7 @@ function Hero() {
           transition={{ duration: 0.7, ease: "easeOut" }}
           className="relative"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/6 px-4 py-2 text-sm font-medium text-slate-200 shadow-[0_8px_20px_rgba(2,6,23,0.16)]">
-            <Sparkles size={16} />
+          <div className="inline-flex items-center rounded-full border border-white/10 bg-white/6 px-4 py-2 text-sm font-medium text-slate-200 shadow-[0_8px_20px_rgba(2,6,23,0.16)]">
             Portfolio of Justine Abner Castres
           </div>
 
@@ -32,7 +31,7 @@ function Hero() {
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
               href="#projects"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-300 px-6 py-3 font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-emerald-200"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-[linear-gradient(135deg,#059669_0%,#10b981_55%,#d97706_100%)] px-6 py-3 font-semibold text-white shadow-[0_12px_30px_rgba(5,150,105,0.22)] transition hover:-translate-y-0.5 hover:brightness-105"
             >
               View Projects
               <ArrowRight size={18} />
@@ -72,45 +71,15 @@ function Hero() {
           transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
           className="relative"
         >
-          <div className="absolute inset-0 rounded-[2.4rem] bg-emerald-300/10 blur-3xl" />
-          <div className="relative overflow-hidden rounded-[2.4rem] border border-white/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.05),rgba(255,255,255,0.02))] p-5 shadow-[0_28px_80px_rgba(2,6,23,0.45)] backdrop-blur-xl sm:p-6">
-            <div className="grid gap-5">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-[0.32em] text-slate-400">Featured Profile</p>
-                  <h2 className="mt-2 font-['Space_Grotesk'] text-2xl font-bold text-white">
-                    Quietly Technical
-                  </h2>
-                </div>
-                <span className="rounded-full border border-amber-200/15 bg-amber-200/10 px-3 py-1 text-xs uppercase tracking-[0.24em] text-amber-100/90">
-                  Portfolio 2026
-                </span>
-              </div>
-
-              <div className="overflow-hidden rounded-[1.9rem] border border-white/8 bg-[linear-gradient(180deg,rgba(7,17,31,0.45),rgba(7,17,31,0.82))]">
-                <img
-                  src="/profile-cartoon.png"
-                  alt="Cartoon profile of Justine Abner Castres"
-                  className="h-full w-full object-cover"
-                />
-              </div>
-
-              <div className="grid gap-4 sm:grid-cols-[1.2fr_0.8fr]">
-                <div className="rounded-[1.5rem] border border-white/8 bg-white/[0.03] p-5">
-                  <p className="text-xs uppercase tracking-[0.24em] text-emerald-200/80">Approach</p>
-                  <p className="mt-3 text-sm leading-7 text-slate-300">
-                    I focus on useful systems, thoughtful interfaces, and practical technology that
-                    can move from concept to real-world use.
-                  </p>
-                </div>
-                <div className="rounded-[1.5rem] border border-white/8 bg-white/[0.03] p-5">
-                  <p className="text-xs uppercase tracking-[0.24em] text-slate-400">Specialty</p>
-                  <p className="mt-3 text-sm leading-7 text-slate-300">
-                    Web development, information systems, and hardware-supported projects.
-                  </p>
-                </div>
-              </div>
-            </div>
+          <div className="absolute inset-0 rounded-[2.4rem] bg-emerald-300/8 blur-3xl" />
+          <div className="absolute inset-x-10 top-6 h-24 rounded-full bg-emerald-300/10 blur-3xl" />
+          <div className="relative overflow-hidden rounded-[2rem]">
+            <div className="pointer-events-none absolute inset-0 rounded-[2rem] shadow-[inset_0_0_80px_rgba(7,17,31,0.18)]" />
+            <img
+              src="/profile-cartoon.png"
+              alt="Cartoon profile of Justine Abner Castres"
+              className="h-full w-full object-cover"
+            />
           </div>
         </motion.div>
       </div>
