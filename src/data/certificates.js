@@ -1,0 +1,73 @@
+export const certificates = [
+  {
+    title: "Building a Professional IT Portfolio: Showcasing Your Skills and Projects",
+    issuer: "Issuer to be updated",
+    year: "September 2024",
+    type: "Seminar",
+    image: "/certificates/cert1.png",
+  },
+  {
+    title: "Cybersecurity in the Age of Artificial Intelligence",
+    issuer: "Issuer to be updated",
+    year: "December 2025",
+    type: "Seminar",
+    image: "/certificates/cert2.png",
+  },
+  {
+    title: "Cybersecurity: Understanding Digital Threats",
+    issuer: "Issuer to be updated",
+    year: "November 2025",
+    type: "Seminar",
+    image: "/certificates/cert3.png",
+  },
+  {
+    title:
+      "Career Readiness Workshop: Crafting Professional Application Letters and Resume for Future IT Professional",
+    issuer: "Issuer to be updated",
+    year: "November 2025",
+    type: "Workshop",
+    image: "/certificates/cert4.png",
+  },
+  {
+    title: "Mock Interview Workshop",
+    issuer: "Issuer to be updated",
+    year: "November 2025",
+    type: "Workshop",
+    image: "/certificates/cert5.jpg",
+  },
+  {
+    title: "Professionalism and Work Ethics in the Tech Industry",
+    issuer: "Issuer to be updated",
+    year: "September 2025",
+    type: "Seminar",
+    image: "/certificates/cert6.png",
+  },
+  {
+    title: "Harnessing Python for Data Analysis: Insights into Development and Best Practices",
+    issuer: "Issuer to be updated",
+    year: "September 2024",
+    type: "Seminar",
+    image: "/certificates/cert7.png",
+  },
+  {
+    title: "Capstone Project Presentation Techniques and Documentation Standards",
+    issuer: "Issuer to be updated",
+    year: "November 2025",
+    type: "Seminar",
+    image: "/certificates/cert8.png",
+  },
+  {
+    title: "Fundamentals of Cybersecurity Success",
+    issuer: "Issuer to be updated",
+    year: "October 2024",
+    type: "Seminar",
+    image: "/certificates/cert9.png",
+  },
+  {
+    title: "Introduction to 5G Networks and Vision of 6G in the Future",
+    issuer: "Issuer to be updated",
+    year: "October 2024",
+    type: "Seminar",
+    image: "/certificates/cert10.png",
+  },
+];
